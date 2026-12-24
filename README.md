@@ -2,6 +2,7 @@
 
 > **Clean hand-coded portfolio — plain HTML/CSS, no frameworks, no AI tools.**
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://loharswapnil807-source.github.io/portfolio/)
 [![HTML5](https://img.shields.io/badge/HTML5-Hand--coded-E34F26?logo=html5&logoColor=white)](index.html)
 [![CSS3](https://img.shields.io/badge/CSS3-Hand--coded-1572B6?logo=css3&logoColor=white)](style.css)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-f7df1e?logo=javascript&logoColor=black)](main.js)
@@ -26,6 +27,8 @@
 </details>
 
 A single-page personal portfolio written entirely by hand as a learning exercise in **HTML, CSS, and vanilla JavaScript** — no frameworks, no build step, no AI-generated code. Kept as-is as a record of where the journey started.
+
+**[View the live site](https://loharswapnil807-source.github.io/portfolio/)**
 
 ## What's inside
 
