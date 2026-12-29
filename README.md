@@ -72,6 +72,10 @@ docs/readme/  README screenshots and real capture GIF
 | [continuum-of-time](https://github.com/loharswapnil807-source/continuum-of-time) | Three.js watchmaking experience |
 | [Cake-Shop](https://github.com/loharswapnil807-source/Cake-Shop) | Swapnil's Sweets — first GitHub project |
 
+## License
+
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
 ---
 
 Built by [Swapnil Lohar](https://github.com/loharswapnil807-source) · [GitHub profile](https://github.com/loharswapnil807-source)
